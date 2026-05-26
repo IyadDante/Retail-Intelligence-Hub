@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Power BI temp files
+*.tmp
+*.bak
+
+# VS Code
+.vscode/
+
+# System
+Thumbs.db
+.DS_Store

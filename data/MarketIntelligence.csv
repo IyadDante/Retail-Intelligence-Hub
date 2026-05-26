@@ -1,0 +1,65 @@
+ProductID,Province,SearchTrendScore,SocialBuzzScore,CompetitorPressure,SeasonalDemand,RecommendedAudience
+1,Ontario,82,76,45,70,Young Professionals
+1,British Columbia,88,82,40,65,Tech Enthusiasts
+1,Alberta,75,60,55,55,Families
+1,Quebec,68,58,60,50,Students
+,,,,,,
+2,Ontario,90,80,38,72,Students
+2,British Columbia,86,77,42,68,Young Professionals
+2,Alberta,65,52,58,50,Families
+2,Quebec,72,61,50,55,Students
+,,,,,,
+3,Ontario,93,89,30,75,Students
+3,British Columbia,95,91,25,78,Young Professionals
+3,Alberta,80,70,40,60,Families
+3,Quebec,78,72,45,58,Students
+,,,,,,
+4,Ontario,88,84,40,74,Young Professionals
+4,British Columbia,91,88,35,70,Tech Enthusiasts
+4,Alberta,70,65,50,60,Families
+4,Quebec,76,69,48,55,Professionals
+,,,,,,
+5,Ontario,55,40,65,45,Families
+5,British Columbia,50,35,68,42,Families
+5,Alberta,75,58,45,65,Families
+5,Quebec,70,60,50,62,Students
+,,,,,,
+6,Ontario,60,45,60,50,Families
+6,British Columbia,55,40,65,48,Families
+6,Alberta,82,66,40,70,Families
+6,Quebec,74,60,50,65,Young Professionals
+,,,,,,
+7,Ontario,68,58,50,65,Professionals
+7,British Columbia,72,62,45,68,Outdoor Enthusiasts
+7,Alberta,90,80,30,88,Outdoor Enthusiasts
+7,Quebec,70,65,45,62,Families
+,,,,,,
+8,Ontario,78,70,42,85,Young Professionals
+8,British Columbia,72,68,48,75,Coffee Lovers
+8,Alberta,65,55,55,60,Families
+8,Quebec,80,72,40,82,Coffee Lovers
+,,,,,,
+9,Ontario,60,50,55,50,Families
+9,British Columbia,72,60,45,65,Home Owners
+9,Alberta,80,68,38,72,Families
+9,Quebec,66,55,50,58,Families
+,,,,,,
+10,Ontario,70,62,48,75,Students
+10,British Columbia,82,76,40,88,Sports Enthusiasts
+10,Alberta,78,72,45,80,Families
+10,Quebec,65,58,55,60,Students
+,,,,,,
+11,Ontario,72,65,45,78,Sports Enthusiasts
+11,British Columbia,90,84,30,92,Sports Enthusiasts
+11,Alberta,85,80,35,88,Families
+11,Quebec,68,62,50,70,Students
+,,,,,,
+12,Ontario,80,75,35,82,Students
+12,British Columbia,72,68,42,78,Readers
+12,Alberta,60,50,55,60,Families
+12,Quebec,92,88,25,90,Readers
+,,,,,,
+13,Ontario,85,80,35,88,Families
+13,British Columbia,78,72,42,80,Families
+13,Alberta,72,68,48,75,Families
+13,Quebec,88,82,30,90,Families
