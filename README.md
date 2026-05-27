@@ -9,9 +9,7 @@ This project centralizes multiple data sources into a retail intelligence platfo
 - Which products perform best by region
 - Which products should be removed or promoted
 - Product replacement recommendations
-- Inventory optimization opportunities
 - Regional customer trends
-- Automation opportunities
 
 The goal is to reduce manual analysis and provide actionable business insights through dashboards and automation.
 
